@@ -1,9 +1,41 @@
-# Hey 👋, This is Taeyoon Kim
+# Hey 👋, I'm Taeyoon Kim (@partrita)
+
+**Antibody engineering · Bioinformatics · Automation**
 
 [![Gmail Badge](https://img.shields.io/badge/-deepthought@postech.ac.kr-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:deepthought@postech.ac.kr)](mailto:deepthought@postech.ac.kr)
 [![Linkedin Badge](https://img.shields.io/badge/-partrita-0072b1?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/partrita/)](https://www.linkedin.com/in/partrita/) 
 [![Github Badge](https://img.shields.io/badge/-partrita-grey?style=flat&logo=github&logoColor=white&link=https://github.com/partrita/)](https://www.github.com/partrita/)
 [![Twitter Badge](https://img.shields.io/badge/-partrita-00acee?style=flat&logo=twitter&logoColor=white&link=https://twitter.com/partrita/)](https://www.twitter.com/partrita/) [![Portfolio Badge](https://img.shields.io/badge/portfolio-web-blue?style=flat&link=https://tomorrow-lab.github.io/)](https://tomorrow-lab.github.io/)
+
+I build open-source tools where biologics R&D meets code — antibody sequence analysis, literature and clinical-trial monitoring, and small daily automation that I actually run myself. Everything listed below is live and maintained.
+
+## 🔬 Antibody engineering
+
+- **[abcat](https://github.com/partrita/abcat)** — Antibody heavy/light chain analysis in one command. Variable domains are numbered (IMGT, Kabat, Chothia) and CDR1/2/3 + framework regions extracted through [ANARCII](https://github.com/oxpig/ANARCII); constant domains are classified into isotype, subclass, IMGT allele, isoallotype and allotype. Python CLI + library. [`pip install abcat`](https://pypi.org/project/abcat/)
+
+## 🧬 Literature, trials & preprint automation
+
+Daily pipelines that fetch, score and publish on their own — GitHub Actions and Pages only, no server.
+
+- **[pubmed-miner](https://github.com/partrita/pubmed-miner)** · [live](https://partrita.github.io/pubmed-miner/) — Searches PubMed for the topics you configure, scores papers by citations, journal impact, recency and relevance, and publishes the essential reads as an MdBook site with change tracking.
+- **[clinicaltrial-watch](https://github.com/partrita/clinicaltrial-watch)** · [live](https://partrita.github.io/clinicaltrial-watch/) — Watches ClinicalTrials.gov for recruitment status, phase and primary completion date changes on the targets you track, and publishes the full before/after diff history as a Quarto site.
+- **[daily-biorXiv-explained](https://github.com/partrita/daily-biorXiv-explained)** · [live](https://partrita.github.io/daily-biorXiv-explained/) — Crawls bioRxiv every day, summarizes new preprints with an LLM, and highlights the ones matching your own keywords.
+
+## 📈 Market trackers
+
+- **[stablecoin-tracker](https://github.com/partrita/stablecoin-tracker)** · [live](https://partrita.github.io/stablecoin-tracker/) — Daily market cap, dominance and news for the top USD stablecoins, collected from CoinGecko/DefiLlama and charted automatically.
+- **[kimchi-gold](https://github.com/partrita/kimchi-gold)** · [live](https://partrita.github.io/kimchi-gold/) — Computes the Korea premium ("kimchi premium") between KRX and international gold prices, with outlier detection and premium-based strategy backtesting.
+
+## ⌨️ Tools & reference
+
+- **[FiraD2](https://github.com/partrita/FiraD2)** — A programming font that keeps FiraCode's ligatures and adds full Hangul coverage from D2Coding. Regular, Nerd Font and web-font builds.
+- **[cheatsheets](https://github.com/partrita/cheatsheets)** · [live](https://partrita.github.io/cheatsheets/) — Printable cheat sheets typeset in Typst and released as PDFs — built to be printed and taped next to the monitor.
+
+## ✍️ Writing
+
+- **[partrita.github.io](https://partrita.github.io)** — Notes on antibodies, data, and the tools I build around them.
+
+## About me
 
 <p align='left'>
 I wear many hats: a biologist unraveling the mysteries of life, an artist finding expression through painting, a developer who crafts code with intention, and an author-in-the-making sharing stories and insights.
@@ -33,28 +65,31 @@ I thrive on diverse perspectives, constantly seeking new viewpoints that challen
 ```
 📅 I'm most productive on Thursdays!
 
-Monday      	1134   commits	███████████████████████████░░░	13.75%
-Tuesday     	1219   commits	█████████████████████████████░	14.78%
-Wednesday   	1155   commits	███████████████████████████░░░	14.01%
-Thursday    	1256   commits	██████████████████████████████	15.23%
-Friday      	1164   commits	███████████████████████████░░░	14.12%
-Saturday    	1173   commits	████████████████████████████░░	14.23%
-Sunday      	1145   commits	███████████████████████████░░░	13.89%
+Monday     	1134   commits	███████████████████████████░░░	13.75%
+Tuesday    	1219   commits	█████████████████████████████░	14.78%
+Wednesday  	1155   commits	███████████████████████████░░░	14.01%
+Thursday   	1256   commits	██████████████████████████████	15.23%
+Friday     	1164   commits	███████████████████████████░░░	14.12%
+Saturday   	1173   commits	████████████████████████████░░	14.23%
+Sunday     	1145   commits	███████████████████████████░░░	13.89%
 ```
 
 ```
 🧪 Python for the win!
 
-Python      	37     repos	██████████████████████████████	30.08%
-CSS         	16     repos	████████████░░░░░░░░░░░░░░░░░░	13.01%
-HTML        	12     repos	█████████░░░░░░░░░░░░░░░░░░░░░	9.76%
-Dockerfile  	8      repos	██████░░░░░░░░░░░░░░░░░░░░░░░░	6.50%
-TeX         	8      repos	██████░░░░░░░░░░░░░░░░░░░░░░░░	6.50%
+Python     	37     repos	██████████████████████████████	30.08%
+CSS        	16     repos	████████████░░░░░░░░░░░░░░░░░░	13.01%
+HTML       	12     repos	█████████░░░░░░░░░░░░░░░░░░░░░	9.76%
+Dockerfile 	8      repos	██████░░░░░░░░░░░░░░░░░░░░░░░░	6.50%
+TeX        	8      repos	██████░░░░░░░░░░░░░░░░░░░░░░░░	6.50%
 ```
 
 <!-- README-STATS:END -->
 
-# Random funny quotes
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=partrita" alt="mystreak"/>
+
+<details>
+<summary>Random quote &amp; joke</summary>
 
 <a href='https://github.com/marketplace/actions/quote-readme'>
 <!--STARTS_HERE_QUOTE_README-->
@@ -62,10 +97,6 @@ TeX         	8      repos	██████░░░░░░░░░░░░
 <!--ENDS_HERE_QUOTE_README-->
 </a>
 
-# Random jokes
-
 <a href="https://readme-jokes.vercel.app"><img align="center" src="https://readme-jokes.vercel.app/api" alt="README Jokes"></a>
 
-# My streak
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=partrita" alt="mystreak"/>
+</details>
