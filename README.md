@@ -9,6 +9,16 @@
 
 I build open-source tools where biologics R&D meets code — antibody sequence analysis, literature and clinical-trial monitoring, and small daily automation that I actually run myself. Everything listed below is live and maintained.
 
+## ⭐ Featured
+
+- **[MonaPDFsa](https://github.com/partrita/MonaPDFsa)** — Desktop PDF viewer and permanent redaction editor built with Rust (`lopdf`), Tauri v2, React, and PDF.js.
+- **[GlazeBar](https://github.com/partrita/GlazeBar)** — Native Rust status bar for Windows 11 with a bundled GlazeWM installer.
+- **[abcat](https://github.com/partrita/abcat)** · [`pip install abcat`](https://pypi.org/project/abcat/) — Antibody heavy/light chain analysis CLI & library (IMGT/Kabat/Chothia numbering, CDR/FR, isotype/allotype).
+- **[kr-dart-mcp](https://github.com/partrita/kr-dart-mcp)** — Python MCP server for Korean DART electronic disclosures, financial summaries, and major shareholders.
+- **[typst-resume](https://github.com/partrita/typst-resume)** — Plain-text YAML-driven Typst resume template with automated GitHub Actions PDF releases.
+- **[FiraD2](https://github.com/partrita/FiraD2)** — Programming font combining FiraCode ligatures with D2Coding Hangul coverage (Regular, Nerd Font, WOFF2).
+- **[daily-biorXiv-explained](https://github.com/partrita/daily-biorXiv-explained)** · [live](https://partrita.github.io/daily-biorXiv-explained/) — Daily bioRxiv crawler with LLM summaries and keyword highlights.
+
 ## 🔬 Antibody engineering
 
 - **[abcat](https://github.com/partrita/abcat)** — Antibody heavy/light chain analysis in one command. Variable domains are numbered (IMGT, Kabat, Chothia) and CDR1/2/3 + framework regions extracted through [ANARCII](https://github.com/oxpig/ANARCII); constant domains are classified into isotype, subclass, IMGT allele, isoallotype and allotype. Python CLI + library. [`pip install abcat`](https://pypi.org/project/abcat/)
